@@ -6,7 +6,7 @@
 ![GraphQL](https://img.shields.io/badge/GraphQL-Netflix%20DGS-E10098?logo=graphql&logoColor=white)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A Spring Boot backend for a multi-user publishing platform (articles, comments, tags, user profiles, follows, favorites). The same domain is exposed through a **REST API** and a **GraphQL API**. It is built on **Domain-Driven Design**, **CQRS**, and the **Data Mapper** pattern with MyBatis, and is secured with stateless **JWT** authentication through Spring Security.
+A Spring Boot backend for a multi-user publishing platform (articles, comments, tags, user profiles, follows, favorites). The same domain is exposed through a **REST API** and a **GraphQL API**. It is built on **Domain-Driven Design**, **CQRS**, and the **Data Mapper** pattern with MyBatis, and is secured with stateless **JWT** authentication through Spring Security
 
 The API follows the [RealWorld](https://github.com/gothinkster/realworld) backend specification, so any compliant RealWorld frontend can use it as a drop-in backend.
 
