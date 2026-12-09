@@ -26,7 +26,7 @@ public class MyBatisArticleRepositoryTest extends DbTestBase {
 
   @BeforeEach
   public void setUp() {
-    User user = new User("aisensiy@gmail.com", "aisensiy", "123", "bio", "default");
+    User user = new User("nico@gmail.com", "nico", "123", "bio", "default");
     userRepository.save(user);
     article = new Article("test", "desc", "body", Arrays.asList("java", "spring"), user.getId());
   }

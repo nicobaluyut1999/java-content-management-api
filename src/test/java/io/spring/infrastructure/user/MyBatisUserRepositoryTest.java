@@ -19,15 +19,15 @@ public class MyBatisUserRepositoryTest extends DbTestBase {
 
   @BeforeEach
   public void setUp() {
-    user = new User("aisensiy@163.com", "aisensiy", "123", "", "default");
+    user = new User("nico@163.com", "nico", "123", "", "default");
   }
 
   @Test
   public void should_save_and_fetch_user_success() {
     userRepository.save(user);
-    Optional<User> userOptional = userRepository.findByUsername("aisensiy");
+    Optional<User> userOptional = userRepository.findByUsername("nico");
     Assertions.assertEquals(userOptional.get(), user);
-    Optional<User> userOptional2 = userRepository.findByEmail("aisensiy@163.com");
+    Optional<User> userOptional2 = userRepository.findByEmail("nico@163.com");
     Assertions.assertEquals(userOptional2.get(), user);
   }
 

@@ -58,6 +58,10 @@ dependencies {
 
 tasks.named('test') {
 	useJUnitPlatform()
+	// Tests run with a throwaway signing key generated per run, so no JWT secret is ever committed.
+	def testKey = new byte[64]
+	new java.security.SecureRandom().nextBytes(testKey)
+	systemProperty 'jwt.secret', testKey.encodeBase64().toString()
 }
 
 tasks.named('clean') {
